@@ -481,6 +481,16 @@
     font-size: 16.5px;
     font-weight: 600;
   }
+  .project-card .file-row {
+    justify-content: space-between;
+  }
+  .project-link {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11.5px;
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .project-link:hover { text-decoration: underline; }
   .project-card p { color: var(--ink-muted); font-size: 14px; }
   .stack-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 6px; }
 
@@ -648,7 +658,7 @@
           <div class="status-pill"><span class="dot"></span> suite status: passing</div>
         </div>
         <h1>I build test suites that catch what manual testing misses.</h1>
-        <p class="lede">SDET / Automation Engineer with 2 years building Playwright and JavaScript test frameworks for enterprise web apps — plus AI-assisted tooling for failure triage and locator healing.</p>
+        <p class="lede">SDET / Automation Engineer with 2 years building Playwright, API, security, and performance test frameworks for enterprise apps — plus AI-assisted failure triage (Gemini, Claude Code, Playwright MCP) and CI/CD quality gates.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="mailto:devapatlakirankumar@gmail.com">Email me</a>
           <a class="btn btn-ghost" href="tel:+917981460788">+91 79814 60788</a>
@@ -675,8 +685,8 @@
     </div>
     <div class="summary-block">
       <div>
-        <p>Skilled in Page Object Model architecture, session and state management, and root-cause diagnosis of flaky tests across large regression suites.</p>
-        <p>Built AI-assisted testing tools using Claude Code, Playwright MCP, and LLMs for failure analysis and locator-healing recommendations — every suggestion reviewed and validated before merge.</p>
+        <p>Skilled in Service Object Model and Page Object Model architecture, isolated session/state management, JSON Schema contracts, OWASP API security validation, k6 percentile SLAs, and root-cause diagnosis of flaky suites.</p>
+        <p>Built AI-assisted testing pipelines using Gemini AI, Claude Code, and Playwright MCP for secret-redacted failure analysis, AI guardrail evals, and locator-healing recommendations — every fix verified before merge.</p>
       </div>
       <div class="stat-grid">
         <div class="stat"><div class="num">2 yrs</div><div class="label">Automation testing experience</div></div>
@@ -697,19 +707,43 @@
       <div class="skill-card">
         <h3>// languages</h3>
         <div class="chip-row">
-          <span class="chip">JavaScript</span><span class="chip">SQL</span><span class="chip">Java</span>
+          <span class="chip">JavaScript (ESM)</span><span class="chip">SQL (SQLite / SQL Server)</span><span class="chip">Java</span>
         </div>
       </div>
       <div class="skill-card">
-        <h3>// automation & testing</h3>
+        <h3>// ui & hybrid automation</h3>
         <div class="chip-row">
-          <span class="chip">Playwright</span><span class="chip">Selenium WebDriver</span><span class="chip">UI</span><span class="chip">E2E</span><span class="chip">Functional</span><span class="chip">Regression</span><span class="chip">API Testing</span>
+          <span class="chip">Playwright</span><span class="chip">Selenium WebDriver</span><span class="chip">Hybrid API+UI</span><span class="chip">page.route()</span><span class="chip">waitForResponse()</span><span class="chip">E2E & Regression</span>
         </div>
       </div>
       <div class="skill-card">
         <h3>// test architecture</h3>
         <div class="chip-row">
-          <span class="chip">Page Object Model</span><span class="chip">Reusable Components</span><span class="chip">Test Utilities</span><span class="chip">Test Data Mgmt</span><span class="chip">Browser Context Isolation</span><span class="chip">Storage State</span>
+          <span class="chip">Service Object Model</span><span class="chip">Page Object Model</span><span class="chip">Custom Fixtures</span><span class="chip">Faker Data Factories</span><span class="chip">Context Isolation</span><span class="chip">storageState</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h3>// api, contracts & db</h3>
+        <div class="chip-row">
+          <span class="chip">REST APIs</span><span class="chip">APIRequestContext</span><span class="chip">Ajv JSON Schema</span><span class="chip">Idempotency</span><span class="chip">OpenAPI Contracts</span><span class="chip">Parameterized SQL</span><span class="chip">bcrypt Validation</span><span class="chip">Pact / Mock Drift</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h3>// security & performance</h3>
+        <div class="chip-row">
+          <span class="chip">OWASP API Top 10</span><span class="chip">BOLA / IDOR (403)</span><span class="chip">Mass Assignment</span><span class="chip">Rate Limiting (429)</span><span class="chip">k6 Load Testing</span><span class="chip">p95 / p99 SLAs</span><span class="chip">Boundary Value Analysis</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h3>// AI / automation intelligence</h3>
+        <div class="chip-row">
+          <span class="chip">Gemini AI Triage</span><span class="chip">Secret Redaction</span><span class="chip">AI Risk & Guardrail Evals</span><span class="chip">Prompt Injection Checks</span><span class="chip">Claude Code</span><span class="chip">Playwright MCP</span><span class="chip">Locator Healing</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h3>// ci/cd, docker & reporting</h3>
+        <div class="chip-row">
+          <span class="chip">GitHub Actions</span><span class="chip">Docker</span><span class="chip">Playwright HTML & JSON</span><span class="chip">Allure Reports</span><span class="chip">Git</span><span class="chip">Root Cause Analysis</span>
         </div>
       </div>
       <div class="skill-card">
@@ -719,27 +753,9 @@
         </div>
       </div>
       <div class="skill-card">
-        <h3>// api / backend</h3>
+        <h3>// methodologies</h3>
         <div class="chip-row">
-          <span class="chip">REST APIs</span><span class="chip">HTTP</span><span class="chip">JSON</span><span class="chip">API Validation</span>
-        </div>
-      </div>
-      <div class="skill-card">
-        <h3>// AI / automation intelligence</h3>
-        <div class="chip-row">
-          <span class="chip">Claude Code</span><span class="chip">Playwright MCP</span><span class="chip">LLM Failure Analysis</span><span class="chip">Locator Healing</span><span class="chip">Agentic Workflows</span>
-        </div>
-      </div>
-      <div class="skill-card">
-        <h3>// reporting & debugging</h3>
-        <div class="chip-row">
-          <span class="chip">Allure Reports</span><span class="chip">Flaky Test Diagnosis</span><span class="chip">Root Cause Analysis</span>
-        </div>
-      </div>
-      <div class="skill-card">
-        <h3>// tools & platforms</h3>
-        <div class="chip-row">
-          <span class="chip">Git</span><span class="chip">CI/CD</span><span class="chip">Agile/Scrum</span><span class="chip">SDLC</span><span class="chip">STLC</span>
+          <span class="chip">Agile / Scrum</span><span class="chip">SDLC</span><span class="chip">STLC</span><span class="chip">CI Quality Gates</span><span class="chip">Shift-Left Testing</span>
         </div>
       </div>
     </div>
@@ -781,7 +797,23 @@
     </div>
     <div class="project-grid">
       <div class="project-card">
-        <div class="file-row">📁 facebook-dm-helpdesk/</div>
+        <div class="file-row"><span>📁 finledger-sdet-ai-framework/</span><a class="project-link" href="https://github.com/KiranKumarDevapatla/finledger-sdet-ai-framework" target="_blank" rel="noopener">GitHub ↗</a></div>
+        <h3>FinLedger AI — SDET & AI Automation Capstone</h3>
+        <p>Full-stack fintech SUT (Express 5 + SQLite) paired with a 26-test Playwright Service Object + UI POM suite: test-scoped fixtures, Ajv contracts, OWASP security (BOLA 403, Mass Assignment, 429), parameterized DB + bcrypt checks, AI guardrail evals, k6 SLAs (p95 6.38ms, 0% errors), Docker, and 3-job GitHub Actions CI with Gemini failure triage.</p>
+        <div class="stack-row">
+          <span class="chip">Playwright</span><span class="chip">Service Objects</span><span class="chip">Ajv</span><span class="chip">OWASP API</span><span class="chip">SQLite / bcrypt</span><span class="chip">k6</span><span class="chip">Docker</span><span class="chip">GitHub Actions</span><span class="chip">Gemini AI</span>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="file-row"><span>📁 PlaywrightApiTesting/</span><a class="project-link" href="https://github.com/KiranKumarDevapatla/PlaywrightApiTesting" target="_blank" rel="noopener">GitHub ↗</a></div>
+        <h3>Playwright API Automation & Contract Suite</h3>
+        <p>Modular Playwright API framework covering 5-method REST CRUD, API chaining, recursive dynamic Faker factories, custom fixtures, JSON Schema validation, page.route() mocking, Docker, GitHub Actions CI, and failure-triage classification.</p>
+        <div class="stack-row">
+          <span class="chip">Playwright API</span><span class="chip">REST CRUD</span><span class="chip">Faker</span><span class="chip">Ajv</span><span class="chip">Custom Fixtures</span><span class="chip">GitHub Actions</span>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="file-row"><span>📁 facebook-dm-helpdesk/</span></div>
         <h3>Facebook DM HelpDesk</h3>
         <p>Full-stack customer support app integrating the Facebook Graph API for real-time message retrieval, with RESTful APIs and frontend-backend integration.</p>
         <div class="stack-row">
@@ -789,7 +821,7 @@
         </div>
       </div>
       <div class="project-card">
-        <div class="file-row">📁 blood-bank-management/</div>
+        <div class="file-row"><span>📁 blood-bank-management/</span></div>
         <h3>Blood Bank Management System</h3>
         <p>RESTful APIs with a layered architecture, Entity Framework, and SQL Server, including API validation and unit tests.</p>
         <div class="stack-row">
@@ -912,10 +944,10 @@
     { text: '$ node run-profile.js --target=kiran', cls: 'prompt' },
     { text: '> loading candidate profile...', cls: 'muted' },
     { text: '\u2713 SDET / Automation Engineer \u2014 2 yrs experience', cls: 'pass' },
-    { text: '\u2713 Playwright \u00b7 JavaScript \u00b7 Page Object Model', cls: 'pass' },
-    { text: '\u2713 AI-assisted testing: Claude Code + Playwright MCP', cls: 'pass' },
-    { text: '\u2713 100+ tests maintained, 500+ cases migrated', cls: 'pass' },
-    { text: '', cls: 'muted' },
+    { text: '\u2713 Playwright \u00b7 API & Hybrid UI \u00b7 Service & Page Objects', cls: 'pass' },
+    { text: '\u2713 OWASP API Security \u00b7 Ajv \u00b7 k6 p95 6.38ms \u00b7 Docker/CI', cls: 'pass' },
+    { text: '\u2713 AI Triage: Gemini 3.5 \u00b7 Claude Code \u00b7 Playwright MCP', cls: 'pass' },
+    { text: '\u2713 500+ cases migrated \u00b7 26 FinLedger capstone tests passing', cls: 'pass' },
     { text: '> status: PASSED \u2014 ready for review', cls: 'prompt' }
   ];
 
